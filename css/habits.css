@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #F5FFF7;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 16px 32px;
+    box-shadow: 0 2px 10px rgba(46,139,87,0.10);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand .logo-img {
+    width: 36px;
+}
+
+.brand span {
+    font-weight: bold;
+    font-size: 18px;
+    color: #2E8B57;
+}
+
+.topbar nav a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.topbar nav a:hover {
+    text-decoration: underline;
+}
+
+.habit-page {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.habit-page h1 {
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.habit-page > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.add-habit-card,
+.habit-list-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(46,139,87,0.12);
+    margin-bottom: 24px;
+}
+
+.add-habit-card h3,
+.habit-list-card h3 {
+    color: #333;
+    margin-bottom: 16px;
+}
+
+#habitForm {
+    display: flex;
+    gap: 10px;
+}
+
+#habitForm input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+#habitForm button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #2E8B57;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#habitForm button:hover {
+    background: #1E6F43;
+}
+
+.habit-list {
+    list-style: none;
+}
+
+.habit-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eaf7ee;
+}
+
+.habit-item:last-child {
+    border-bottom: none;
+}
+
+.habit-item.done .habit-name {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.habit-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.habit-checkbox {
+    width: 20px;
+    height: 20px;
+    accent-color: #2E8B57;
+    cursor: pointer;
+}
+
+.habit-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.habit-streak {
+    font-size: 12px;
+    color: #4CAF50;
+}
+
+.delete-habit {
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-habit:hover {
+    color: #d9534f;
+}
+
+.empty-state {
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px 0;
+}

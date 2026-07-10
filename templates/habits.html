@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker | VMPMFit</title>
+    <link rel="stylesheet" href="../css/habits.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="dashboard.html">&larr; Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="habit-page">
+        <h1>Habit Tracker</h1>
+        <p>Small steps, repeated daily, become big transformations.</p>
+
+        <section class="add-habit-card">
+            <h3>Add a Habit</h3>
+            <form id="habitForm">
+                <input type="text" id="habitName" placeholder="e.g. Drink water before breakfast" required>
+                <button type="submit">Add Habit</button>
+            </form>
+        </section>
+
+        <section class="habit-list-card">
+            <h3>Today's Habits</h3>
+            <ul id="habitList" class="habit-list"></ul>
+            <p id="emptyState" class="empty-state">No habits yet — add one above to get started.</p>
+        </section>
+    </main>
+
+    <script src="../js/habits.js"></script>
+</body>
+</html>

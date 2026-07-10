@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Tracker | VMPMFit</title>
+    <link rel="stylesheet" href="../css/water.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="dashboard.html">&larr; Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="water-page">
+        <h1>Water Tracker</h1>
+        <p>Stay hydrated — log your water intake throughout the day.</p>
+
+        <section class="water-summary">
+            <div class="water-circle">
+                <span id="waterTotal">0</span>
+                <small>/ <span id="waterGoal">2500</span> ml</small>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </section>
+
+        <section class="quick-add">
+            <h3>Quick Add</h3>
+            <div class="quick-buttons">
+                <button class="quick-btn" data-amount="250">+250 ml</button>
+                <button class="quick-btn" data-amount="500">+500 ml</button>
+                <button class="quick-btn" data-amount="750">+750 ml</button>
+                <button class="quick-btn" data-amount="1000">+1000 ml</button>
+            </div>
+        </section>
+
+        <section class="custom-add">
+            <h3>Custom Amount</h3>
+            <form id="customForm">
+                <input type="number" id="customAmount" placeholder="Amount in ml" min="1" required>
+                <button type="submit">Add</button>
+            </form>
+        </section>
+
+        <section class="water-log">
+            <h3>Today's Log</h3>
+            <ul id="waterList" class="water-list"></ul>
+            <p id="emptyState" class="empty-state">No water logged yet today.</p>
+            <button id="resetBtn" class="reset-btn">Reset Today</button>
+        </section>
+    </main>
+
+    <script src="../js/water.js"></script>
+</body>
+</html>

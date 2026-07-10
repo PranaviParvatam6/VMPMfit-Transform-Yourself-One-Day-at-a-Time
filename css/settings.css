@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #F5FFF7;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 16px 32px;
+    box-shadow: 0 2px 10px rgba(46,139,87,0.10);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand .logo-img {
+    width: 36px;
+}
+
+.brand span {
+    font-weight: bold;
+    font-size: 18px;
+    color: #2E8B57;
+}
+
+.topbar nav a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.topbar nav a:hover {
+    text-decoration: underline;
+}
+
+.settings-page {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.settings-page h1 {
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.settings-page > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.settings-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(46,139,87,0.12);
+    margin-bottom: 24px;
+}
+
+.settings-card h3 {
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.settings-card div {
+    margin-bottom: 16px;
+}
+
+.settings-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.settings-card input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.settings-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2E8B57;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.settings-card button:hover {
+    background: #1E6F43;
+}
+
+.msg {
+    font-size: 13px;
+    text-align: center;
+    min-height: 16px;
+    margin-bottom: 4px;
+}
+
+/* Danger zone */
+.danger-zone {
+    border: 1px solid #f5c2c2;
+}
+
+.danger-zone h3 {
+    color: #d9534f;
+}
+
+.danger-zone p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.danger-zone button {
+    background: #d9534f;
+}
+
+.danger-zone button:hover {
+    background: #c9302c;
+}

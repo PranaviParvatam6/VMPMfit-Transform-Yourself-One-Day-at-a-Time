@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Calculator | VMPMFit</title>
+    <link rel="stylesheet" href="../css/calorie.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="dashboard.html">&larr; Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="calories-page">
+        <h1>Calorie Calculator</h1>
+        <p>Find your daily calorie needs based on your body and activity level.</p>
+
+        <section class="calc-card">
+            <form id="calorieForm">
+                <div class="row">
+                    <div>
+                        <label for="age">Age</label>
+                        <input type="number" id="age" min="1" required>
+                    </div>
+                    <div>
+                        <label for="gender">Gender</label>
+                        <select id="gender" required>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div>
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" min="0" required>
+                    </div>
+                    <div>
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" min="0" step="0.1" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="activity">Activity Level</label>
+                    <select id="activity" required>
+                        <option value="1.2">Sedentary (little or no exercise)</option>
+                        <option value="1.375">Light (exercise 1-3 days/week)</option>
+                        <option value="1.55">Moderate (exercise 3-5 days/week)</option>
+                        <option value="1.725">Active (exercise 6-7 days/week)</option>
+                        <option value="1.9">Very Active (physical job or 2x/day training)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="goal">Goal</label>
+                    <select id="goal" required>
+                        <option value="lose">Lose Weight</option>
+                        <option value="maintain">Maintain Weight</option>
+                        <option value="gain">Gain Muscle</option>
+                    </select>
+                </div>
+                <button type="submit">Calculate</button>
+            </form>
+        </section>
+
+        <section class="result-card" id="resultCard" style="display:none;">
+            <h3>Your Daily Targets</h3>
+            <div class="result-grid">
+                <div class="result-item">
+                    <span class="result-label">BMR</span>
+                    <span class="result-value" id="bmrValue">--</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">Maintenance Calories</span>
+                    <span class="result-value" id="maintenanceValue">--</span>
+                </div>
+                <div class="result-item highlight">
+                    <span class="result-label">Recommended Daily Calories</span>
+                    <span class="result-value" id="targetValue">--</span>
+                </div>
+            </div>
+            <p class="result-note">This is an estimate based on the Mifflin-St Jeor formula. Consult a professional for personalized medical or nutrition advice.</p>
+        </section>
+    </main>
+
+    <script src="../js/calorie.js"></script>
+</body>
+</html>

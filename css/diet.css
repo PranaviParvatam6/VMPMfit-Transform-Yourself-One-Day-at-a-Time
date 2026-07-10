@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #F5FFF7;
+}
+
+/* Top bar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 16px 32px;
+    box-shadow: 0 2px 10px rgba(46,139,87,0.10);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand .logo-img {
+    width: 36px;
+}
+
+.brand span {
+    font-weight: bold;
+    font-size: 18px;
+    color: #2E8B57;
+}
+
+.topbar nav a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.topbar nav a:hover {
+    text-decoration: underline;
+}
+
+/* Page content */
+.diet-page {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.diet-page h1 {
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.diet-page > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Calorie summary */
+.calorie-summary {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(46,139,87,0.12);
+    margin-bottom: 24px;
+}
+
+.calorie-summary h3 {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.calorie-total {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 14px;
+}
+
+.progress-bar {
+    background: #f1e6ec;
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background: #2E8B57;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+/* Add meal form */
+.add-meal-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(46,139,87,0.12);
+    margin-bottom: 24px;
+}
+
+.add-meal-card h3 {
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.add-meal-card div {
+    margin-bottom: 16px;
+}
+
+.add-meal-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.add-meal-card input,
+.add-meal-card select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.add-meal-card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2E8B57;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-meal-card button:hover {
+    background: #1E6F43;
+}
+
+/* Meal log list */
+.meal-log {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(46,139,87,0.12);
+}
+
+.meal-log h3 {
+    color: #333;
+    margin-bottom: 14px;
+}
+
+.meal-list {
+    list-style: none;
+}
+
+.meal-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1e6ec;
+}
+
+.meal-item:last-child {
+    border-bottom: none;
+}
+
+.meal-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.meal-type {
+    font-size: 12px;
+    color: #4CAF50;
+    text-transform: capitalize;
+}
+
+.meal-calories {
+    color: #2E8B57;
+    font-weight: bold;
+}
+
+.empty-state {
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px 0;
+}

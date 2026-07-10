@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Tracker | VMPMFit</title>
+    <link rel="stylesheet" href="../css/diet.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="dashboard.html">&larr; Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="diet-page">
+        <h1>Diet Tracker</h1>
+        <p>Log what you eat and keep an eye on your daily calories.</p>
+
+        <section class="calorie-summary">
+            <h3>Today's Calories</h3>
+            <p class="calorie-total"><span id="totalCalories">0</span> / <span id="calorieGoal">2000</span> kcal</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </section>
+
+        <section class="add-meal-card">
+            <h3>Log a Meal</h3>
+            <form id="mealForm">
+                <div>
+                    <label for="foodName">Food Name</label>
+                    <input type="text" id="foodName" name="foodName" placeholder="e.g. Grilled chicken salad" required>
+                </div>
+                <div>
+                    <label for="calories">Calories</label>
+                    <input type="number" id="calories" name="calories" placeholder="e.g. 350" min="0" required>
+                </div>
+                <div>
+                    <label for="mealType">Meal Type</label>
+                    <select id="mealType" name="mealType" required>
+                        <option value="">Select meal type</option>
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                        <option value="snack">Snack</option>
+                    </select>
+                </div>
+                <button type="submit">Add Meal</button>
+            </form>
+        </section>
+
+        <section class="meal-log">
+            <h3>Today's Meals</h3>
+            <ul id="mealList" class="meal-list">
+                <!-- Meals get added here by diet.js -->
+            </ul>
+            <p id="emptyState" class="empty-state">No meals logged yet today.</p>
+        </section>
+    </main>
+
+    <script src="../js/diet.js"></script>
+</body>
+</html>

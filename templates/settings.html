@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | VMPMFit</title>
+    <link rel="stylesheet" href="../css/settings.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="dashboard.html">&larr; Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="settings-page">
+        <h1>Settings</h1>
+        <p>Manage your account and security.</p>
+
+        <section class="settings-card">
+            <h3>Change Password</h3>
+            <form id="passwordForm">
+                <div>
+                    <label for="currentPassword">Current Password</label>
+                    <input type="password" id="currentPassword" required>
+                </div>
+                <div>
+                    <label for="newPassword">New Password</label>
+                    <input type="password" id="newPassword" minlength="6" required>
+                </div>
+                <div>
+                    <label for="confirmNewPassword">Confirm New Password</label>
+                    <input type="password" id="confirmNewPassword" minlength="6" required>
+                </div>
+                <p id="passwordMsg" class="msg"></p>
+                <button type="submit">Update Password</button>
+            </form>
+        </section>
+
+        <section class="settings-card danger-zone">
+            <h3>Danger Zone</h3>
+            <p>Deleting your account permanently removes all your data — meals, water logs, weight history, and habits. This cannot be undone.</p>
+            <button id="deleteAccountBtn">Delete My Account</button>
+        </section>
+    </main>
+
+    <script src="../js/settings.js"></script>
+</body>
+</html>

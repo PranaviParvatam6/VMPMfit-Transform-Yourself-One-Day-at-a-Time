@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | VMPMFit</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="icon" href="../assests/logo/favicon.ico">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <img src="../assests/logo/primarylogo.png" alt="VMPMFit Logo" class="logo-img">
+            <span>VMPMfit</span>
+        </div>
+        <nav>
+            <a href="profile.html">Profile</a>
+            <button id="logoutBtn">Log Out</button>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <section class="welcome">
+            <h1 id="welcomeMsg">Welcome back!</h1>
+            <p>Here's your summary for today.</p>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Calories Today</h3>
+                <p class="stat-value" id="caloriesValue">0 / 2000</p>
+                <a href="diet.html" class="stat-link">Log a meal &rarr;</a>
+            </div>
+
+            <div class="stat-card">
+                <h3>Water Intake</h3>
+                <p class="stat-value" id="waterValue">0 / 2500 ml</p>
+                <a href="water.html" class="stat-link">Log water &rarr;</a>
+            </div>
+
+            <div class="stat-card">
+                <h3>Current Weight</h3>
+                <p class="stat-value" id="weightValue">-- kg</p>
+                <a href="progress.html" class="stat-link">View progress &rarr;</a>
+            </div>
+        </section>
+
+        <section class="quick-links">
+            <a href="diet.html" class="quick-card">🍽️ Diet Plan</a>
+            <a href="water.html" class="quick-card">💧 Water Tracker</a>
+            <a href="progress.html" class="quick-card">📈 Progress</a>
+            <a href="habit.html" class="quick-card">✅ Habits</a>
+            <a href="calories.html" class="quick-card">🔥 Calorie Calculator</a>
+            <a href="profile.html" class="quick-card">👤 Profile</a>
+            <a href="settings.html" class="quick-card">⚙️ Settings</a>
+        </section>
+    </main>
+
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
